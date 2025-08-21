@@ -68,3 +68,4 @@
 /home/harmanfullstack/c#/TaskManager/backend/obj/Debug/net8.0/TaskManager.pdb
 /home/harmanfullstack/c#/TaskManager/backend/obj/Debug/net8.0/TaskManager.genruntimeconfig.cache
 /home/harmanfullstack/c#/TaskManager/backend/obj/Debug/net8.0/ref/TaskManager.dll
+/home/harmanfullstack/c#/TaskManager/backend/obj/Debug/net8.0/TaskManager.sourcelink.json

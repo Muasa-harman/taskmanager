@@ -4,7 +4,7 @@ namespace TaskApi.Services
 {
     public interface IUserService
     {
-        ServiceResponse Register(RegisterDto dto);
-        ServiceResponse Login(LoginDto dto);
+        ServiceResponse<RegisterResponseDto> Register(RegisterDto dto);
+        ServiceResponse<LoginResponseDto> Login(LoginDto dto);
     }
 }

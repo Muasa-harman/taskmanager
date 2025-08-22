@@ -4,10 +4,11 @@ namespace TaskApi.Services
 {
     public interface ITaskService
     {
-        IEnumerable<TaskJob> GetTasks(string? status, int? assigneeId);
-        TaskJob? GetTask(int id);
-        TaskJob Create(TaskJob task);
-        TaskJob Update(int id, TaskJob task);
-        bool Delete(int id);
+        ServiceResponse<List<TaskJob>> GetAllTasks();
+        ServiceResponse<List<TaskJob>> GetTasks(string? status, int? assigneeId);
+        ServiceResponse<TaskJob?> GetTaskById(int id);
+        ServiceResponse<TaskJob> CreateTask(TaskJob newTask);
+        ServiceResponse<TaskJob?> UpdateTask(int id, TaskJob updatedTask);
+        ServiceResponse<bool> DeleteTask(int id);
     }
 }

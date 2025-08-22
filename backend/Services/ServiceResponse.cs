@@ -1,9 +1,13 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace TaskApi.Services
 {
-    public class ServiceResponse
+    public class ServiceResponse<T>
     {
         public bool Success { get; set; }
-        public string Message { get; set; }
-        public object? Data { get; set; }
+        [Required]
+        public required string Message { get; set; }
+        public T Data { get; set; } = default!;
     }
+
 }

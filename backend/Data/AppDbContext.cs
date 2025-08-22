@@ -9,17 +9,17 @@ namespace TaskApi.Data
 
         public DbSet<User> Users { get; set; }
         public DbSet<TaskJob> Tasks { get; set; }
-    }
 
-    public class DbContext
-    {
-    }
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            // Store enums as strings in the database (InMemory supports this too)
+            modelBuilder.Entity<TaskJob>()
+                .Property(t => t.Status)
+                .HasConversion<string>();
 
-    public class DbContextOptions<T>
-    {
-    }
-
-    public class DbSet<T>
-    {
+            modelBuilder.Entity<TaskJob>()
+                .Property(t => t.Priority)
+                .HasConversion<string>();
+        }
     }
 }
